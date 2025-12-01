@@ -1,0 +1,51 @@
+body {
+    font-family: 'Share Tech Mono', monospace;
+    background: url("img/descarga.jfif") no-repeat center center fixed;
+    background-size: cover;
+    color: #00ff88;
+}
+
+.nav-2000 {
+    background: #003300;
+    border-bottom: 4px solid #00ff66;
+}
+
+.nav-link-2000 {
+    color: #00ff99 !important;
+    font-weight: bold;
+    text-shadow: 0 0 4px #00ff66;
+}
+
+.nav-link-2000:hover {
+    color: white !important;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+.titulo-2000 {
+    font-size: 2rem;
+    color: #00ff99;
+    text-shadow: 0px 0px 6px #00ff66;
+}
+
+.hero-2000 {
+    height: 60vh;
+    background: rgba(0, 20, 0, 0.7);
+    border-bottom: 4px solid #00ff66;
+}
+
+.btn-2000 {
+    background: #00ff66;
+    border: 2px solid #003300;
+    color: black;
+    font-weight: bold;
+}
+
+.btn-2000:hover {
+    background: #00ffaa;
+    box-shadow: 0 0 10px #00ff88;
+}
+
+.card-2000 {
+    background: rgba(0, 30, 0, 0.85);
+    color: #ffffff
+}
